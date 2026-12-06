@@ -7,7 +7,6 @@ Proyectos de programación y electrónica, organizados por curso. Solo se incluy
 | Proyecto | Tecnología | Descripción |
 |---|---|---|
 | [agario](curso-2026-27/raylib/agario) | C++ · raylib | Juego estilo Agar.io: un círculo que crece al comer comida y evita a un rival. |
-| [plantilla](curso-2026-27/raylib/plantilla) | C · raylib | Plantilla para empezar proyectos con raylib y VS Code. |
 | [simon_dice](curso-2026-27/arduino/simon_dice) | Arduino | Juego "Simon dice" con anillo NeoPixel y pantalla TM1637. |
 | [robot_linea_negra](curso-2026-27/arduino/robot_linea_negra) | Arduino | Robot seguidor de línea con dos servos y dos sensores. |
 | [display_7_segmentos](curso-2026-27/arduino/display_7_segmentos) | Arduino | Control de un display de 7 segmentos. |
