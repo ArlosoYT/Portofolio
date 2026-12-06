@@ -1,31 +1,43 @@
 # Portofolio
 
-Lista de proyectos en los que he trabajado, organizados por curso.
+Proyectos de programación y electrónica, organizados por curso. Solo se incluyen los programas que compilan y funcionan.
 
-## 2026-27
-
-| Proyecto | Tecnología | Descripción |
-|---|---|---|
-| [agario](2026-27/agario) | C++ · raylib | Juego estilo Agar.io: un círculo que crece al comer comida y evita a los rivales. |
-| [raylib-plantilla](2026-27/raylib-plantilla) | C · raylib | Plantilla para empezar proyectos con raylib y VS Code (compilación con `Ctrl+Shift+B`). |
-| [arduino/simonDice](2026-27/arduino/simonDice) | Arduino | Juego "Simon dice" con anillo NeoPixel y pantalla TM1637. |
-| [arduino/robotlineanegra](2026-27/arduino/robotlineanegra) | Arduino | Robot seguidor de línea negra con dos servos y dos sensores. |
-| [arduino/six_SEVEN](2026-27/arduino/six_SEVEN) | Arduino | Control de un display de 7 segmentos. |
-
-## 2025-26
+## Curso 2026-27
 
 | Proyecto | Tecnología | Descripción |
 |---|---|---|
-| [C++/SNAKE](2025-26/C++/SNAKE) | C++ · graphics.h | Juego de la serpiente. |
-| [C++/cuatro_en_raya](2025-26/C++/cuatro_en_raya) | C++ · graphics.h | Cuatro en raya con tablero gráfico. |
-| [C++/programa_base_datos](2025-26/C++/programa_base_datos) | C++ | Programa de base de datos de usuarios guardada en fichero. |
-| [C++/Calculator](2025-26/C++/Calculator) | C++ | Clase `Calculator` separada en `.h` y `.cpp`. |
-| [C++](2025-26/C++) | C++ | Ejercicios: conversores (ASCII, binario, moneda), piedra-papel-tijera, juego de azar, ordenación manual, calculadora de días, velocidad relativista. |
-| [movObj](2025-26/movObj) | C · raylib | Mover una nave con las flechas del teclado. |
-| [ARDUINO](2025-26/ARDUINO) | Arduino | Más de 15 prácticas: LEDs, pulsadores, LDR, display de 7 y 8 segmentos, motor paso a paso, medidor de distancia, tres en raya, robot tortuga. |
-| [Led](2025-26/Led), [Ldr](2025-26/Ldr), [electronica](2025-26/electronica) | C++ · Arduino | Librerías propias para controlar LEDs, fotorresistencias y componentes electrónicos. |
+| [agario](curso-2026-27/raylib/agario) | C++ · raylib | Juego estilo Agar.io: un círculo que crece al comer comida y evita a un rival. |
+| [plantilla](curso-2026-27/raylib/plantilla) | C · raylib | Plantilla para empezar proyectos con raylib y VS Code. |
+| [simon_dice](curso-2026-27/arduino/simon_dice) | Arduino | Juego "Simon dice" con anillo NeoPixel y pantalla TM1637. |
+| [robot_linea_negra](curso-2026-27/arduino/robot_linea_negra) | Arduino | Robot seguidor de línea con dos servos y dos sensores. |
+| [display_7_segmentos](curso-2026-27/arduino/display_7_segmentos) | Arduino | Control de un display de 7 segmentos. |
+
+## Curso 2025-26
+
+### C++
+
+| Proyecto | Descripción |
+|---|---|
+| [juego-snake](curso-2025-26/cpp/juego-snake) | Juego de la serpiente con `graphics.h`. |
+| [cuatro-en-raya](curso-2025-26/cpp/cuatro-en-raya) | Cuatro en raya con tablero gráfico. |
+| [juego-de-azar](curso-2025-26/cpp/juego-de-azar) | Tragaperras de tres números en consola. |
+| [ordenar-numeros](curso-2025-26/cpp/ordenar-numeros) | Ordena cinco números introducidos por el usuario. |
+| [cambio-de-monedas](curso-2025-26/cpp/cambio-de-monedas) | Descompone una cantidad en billetes de 5 y monedas de 2 y 1. |
+
+### Arduino
+
+Quince prácticas: LEDs y pulsadores, sensores infrarrojo, LDR y de distancia, displays de 4, 7 y 8 segmentos, motor paso a paso, servo, tira NeoPixel, tres en raya con teclado matricial y un robot con ultrasonidos. Están en [`curso-2025-26/arduino`](curso-2025-26/arduino).
+
+### Librerías de Arduino
+
+- [led](curso-2025-26/librerias-arduino/led): clase `Led` con `encender()` y `apagar()`.
+- [electronica](curso-2025-26/librerias-arduino/electronica): clases `Led`, `Ldr` e `Infrarrojos`.
+
+### raylib
+
+- [mover-nave](curso-2025-26/raylib/mover-nave): mover una nave con las flechas del teclado. Necesita un `nave.png` propio.
 
 ## Notas
 
-- Solo se incluye el código fuente. Los ejecutables (`.exe`) y los sprites de los juegos no están en el repositorio, así que `movObj` necesita su propio `nave.png` para ejecutarse.
-- Los proyectos con `graphics.h` están pensados para Dev-C++ en Windows.
+- Solo hay código fuente: los ejecutables y los sprites no están en el repositorio.
+- Los proyectos con `graphics.h` y `conio.h` están pensados para Dev-C++ en Windows.
